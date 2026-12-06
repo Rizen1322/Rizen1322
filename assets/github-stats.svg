@@ -9,20 +9,20 @@
 <text x="480" y="101" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#aeb8c8">received stars</text>
 <path d="M32 127H768" stroke="#303641"/>
 <text x="32" y="160" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#aeb8c8">Languages by code size</text>
-<rect x="32.00" y="177" width="321.05" height="12" fill="#9eafc9"/>
-<rect x="353.05" y="177" width="238.08" height="12" fill="#7088a7"/>
-<rect x="591.13" y="177" width="37.55" height="12" fill="#506580"/>
-<rect x="628.69" y="177" width="28.63" height="12" fill="#bb4b4c"/>
-<rect x="657.31" y="177" width="110.69" height="12" fill="#363f4e"/>
+<rect x="32.00" y="177" width="284.22" height="12" fill="#9eafc9"/>
+<rect x="316.22" y="177" width="187.52" height="12" fill="#7088a7"/>
+<rect x="503.74" y="177" width="100.25" height="12" fill="#506580"/>
+<rect x="604.00" y="177" width="42.48" height="12" fill="#bb4b4c"/>
+<rect x="646.48" y="177" width="121.52" height="12" fill="#363f4e"/>
 <circle cx="37" cy="214" r="5" fill="#9eafc9"/>
-<text x="49" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">C# 43.6%</text>
+<text x="49" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">TypeScript 38.6%</text>
 <circle cx="192" cy="214" r="5" fill="#7088a7"/>
-<text x="204" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">TypeScript 32.3%</text>
+<text x="204" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">C# 25.5%</text>
 <circle cx="347" cy="214" r="5" fill="#506580"/>
-<text x="359" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">JavaScript 5.1%</text>
+<text x="359" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">Swift 13.6%</text>
 <circle cx="502" cy="214" r="5" fill="#bb4b4c"/>
-<text x="514" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">Java 3.9%</text>
+<text x="514" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">Rust 5.8%</text>
 <circle cx="657" cy="214" r="5" fill="#363f4e"/>
-<text x="669" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">Other 15.0%</text>
-<text x="32" y="251" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#7e8899">Public non-fork code · Updated 2026-12-05</text>
+<text x="669" y="221" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#aeb8c8">Other 16.5%</text>
+<text x="32" y="251" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#7e8899">Public non-fork code · Updated 2026-12-06</text>
 </svg>
