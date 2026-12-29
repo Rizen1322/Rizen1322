@@ -60,7 +60,7 @@ Native music player for Windows and iOS. AutoMix DJ transitions, My Wave recomme
 
 **[Download for Windows](https://github.com/Rizen1322/MORA/releases/latest)** · [Source](https://github.com/Rizen1322/MORA)
 
-<a href="https://github.com/Rizen1322/MORA"><img src="https://raw.githubusercontent.com/Rizen1322/MORA/main/logo.png" height="96" alt="MORA logo"></a>
+<a href="https://github.com/Rizen1322/MORA"><img src="https://raw.githubusercontent.com/Rizen1322/MORA/main/docs/screenshots/v0.5.6/home.png" width="100%" alt="MORA music player home screen"></a>
 
 <p>
   <img src="assets/icons/windows11.svg" width="32" height="32" alt="Windows" title="Windows"> &nbsp;
